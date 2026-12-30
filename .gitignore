@@ -1,0 +1,8 @@
+node_modules/
+public/gecko.wasm
+public/gecko.wasm.partial
+*.partial
+.DS_Store
+.env
+.env.*
+.netlify/

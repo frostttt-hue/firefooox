@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: firefox-wasm-demo
+    runtime: node
+    plan: free
+    region: oregon
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "20"

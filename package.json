@@ -1,0 +1,19 @@
+{
+  "name": "firefox-wasm-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Firefox-in-WASM demo: static chrome UI + COOP/COEP headers + Wisp WebSocket proxy",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "postinstall": "node scripts/download-assets.mjs",
+    "download-assets": "node scripts/download-assets.mjs",
+    "start": "node server.mjs",
+    "build": "npm run download-assets"
+  },
+  "dependencies": {
+    "@mercuryworkshop/wisp-js": "^0.4.1"
+  }
+}
